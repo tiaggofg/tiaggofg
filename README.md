@@ -1,9 +1,9 @@
 <div align="center">
 
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:0284C7&height=180&section=header&text=Tiago%20Godoy&fontSize=44&fontColor=ffffff&fontAlignY=38&desc=Software%20Engineer%20%E2%80%A2%20Distributed%20Systems%20%2B%20AI%20Engineering&descAlignY=62&descSize=16" width="100%" alt="Header Banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:0284C7&height=100&section=header" width="100%" alt="Header Wave" />
 
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1200&color=38BDF8&center=true&vCenter=true&width=660&lines=Hi+there%2C+I%27m+Tiago+Godoy+%F0%9F%91%8B;Software+Engineer+%40+Koncili+(Grupo+DB1);Distributed+Systems+%E2%80%A2+Cloud+%E2%80%A2+AI+Engineering;Physics+grad+%26+Star+Wars+fan+%E2%9C%A8" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1200&color=38BDF8&center=true&vCenter=true&width=680&lines=Hi+there%2C+I%27m+Tiago+Godoy+%F0%9F%91%8B;Software+Engineer+%40+Koncili+(Grupo+DB1);Distributed+Systems+%E2%80%A2+Cloud+%E2%80%A2+AI+Engineering;Physics+grad+%26+Star+Wars+fan+%E2%9C%A8" alt="Typing SVG" />
   </a>
 
   <br />
@@ -29,9 +29,9 @@
 <div align="center">
 
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java,spring,ts,nodejs,nestjs,angular,react,tailwind,postgres,mongodb,redis,kafka,rabbitmq,aws,docker,kubernetes,prometheus,grafana,githubactions,jenkins,linux,git&perline=11&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=java,spring,ts,nodejs,nestjs,angular,react,tailwind,postgres,mongodb,redis,kafka,rabbitmq,aws,docker,kubernetes,prometheus,grafana,githubactions,jenkins,linux,git&perline=11&theme=light" />
-    <img alt="Tech Stack Icons" src="https://skillicons.dev/icons?i=java,spring,ts,nodejs,nestjs,angular,react,tailwind,postgres,mongodb,redis,kafka,rabbitmq,aws,docker,kubernetes,prometheus,grafana,githubactions,jenkins,linux,git&perline=11&theme=dark" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java%2Cspring%2Cts%2Cnodejs%2Cnestjs%2Cangular%2Creact%2Ctailwind%2Cpostgres%2Cmongodb%2Credis%2Ckafka%2Crabbitmq%2Caws%2Cdocker%2Ckubernetes%2Cprometheus%2Cgrafana%2Cgithubactions%2Cjenkins%2Clinux%2Cgit&perline=11&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=java%2Cspring%2Cts%2Cnodejs%2Cnestjs%2Cangular%2Creact%2Ctailwind%2Cpostgres%2Cmongodb%2Credis%2Ckafka%2Crabbitmq%2Caws%2Cdocker%2Ckubernetes%2Cprometheus%2Cgrafana%2Cgithubactions%2Cjenkins%2Clinux%2Cgit&perline=11&theme=light" />
+    <img alt="Tech Stack Icons" src="https://skillicons.dev/icons?i=java%2Cspring%2Cts%2Cnodejs%2Cnestjs%2Cangular%2Creact%2Ctailwind%2Cpostgres%2Cmongodb%2Credis%2Ckafka%2Crabbitmq%2Caws%2Cdocker%2Ckubernetes%2Cprometheus%2Cgrafana%2Cgithubactions%2Cjenkins%2Clinux%2Cgit&perline=11&theme=dark" />
   </picture>
 
   <br /><br />
