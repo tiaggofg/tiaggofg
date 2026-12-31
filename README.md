@@ -3,7 +3,7 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:0284C7&height=100&section=header" width="100%" alt="Header Wave" />
 
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1200&color=38BDF8&center=true&vCenter=true&width=680&lines=Hi+there%2C+I%27m+Tiago+Godoy+%F0%9F%91%8B;Software+Engineer+%40+Koncili+(Grupo+DB1);Distributed+Systems+%E2%80%A2+Cloud+%E2%80%A2+AI+Engineering;Physics+grad+%26+Star+Wars+fan+%E2%9C%A8" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1200&color=38BDF8&center=true&vCenter=true&width=680&lines=Hi+there%2C+I%27m+Tiago+Godoy+%F0%9F%91%8B;Software+Engineer+%40+Koncili+(Grupo+DB1)" alt="Typing SVG" />
   </a>
 
   <br />
@@ -18,7 +18,7 @@
 ### About Me
 
 - 🔭 Software Engineer at **[Koncili (Grupo DB1)](https://koncili.com/)**, working on high-volume financial distributed systems and performance.
-- ⚛️ Physics grad turned engineer — into **Clean Architecture**, **DDD**, observability, and **AI Engineering / agents**.
+- 🧩 Focused on **Clean Architecture**, **DDD**, observability, and **AI Engineering / agents**.
 - 🛠️ Outside work, shipping side projects like **[lumo-app](https://github.com/tiaggofg/lumo-app)**, **[secret-santa](https://github.com/tiaggofg/secret-santa)**, **[agent-spec-kit](https://github.com/tiaggofg/agent-spec-kit)**, and **[sparkspeak](https://github.com/tiaggofg/sparkspeak)**.
 - 🌌 Big fan of **Star Wars** and the whole geek universe.
 
